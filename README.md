@@ -1,5 +1,5 @@
 
-import o
+import os
 from pathlib import Path
 
 def format_size(size):
